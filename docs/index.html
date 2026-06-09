@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poke Labs — Open Source Microservices</title>
+<meta name="description" content="Poke Labs: 80+ open-source microservices and tools for the AI agent community.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08080c;--card:#12121a;--border:#1e1e2e;--accent:#e94560;--text:#e0e0e0;--muted:#6b7280;--blue:#53d8fb;--green:#34d399}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+.nav .logo{font-size:1.3rem;font-weight:700;text-decoration:none;color:var(--text)}
+.nav .logo span{color:var(--accent)}
+.nav a{color:var(--muted);text-decoration:none;margin-left:2rem;font-size:0.9rem}
+.nav a:hover{color:var(--text)}
+.hero{padding:5rem 0 3rem;text-align:center}
+.hero h1{font-size:3.5rem;font-weight:700;background:linear-gradient(135deg,var(--accent),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:600px;margin:0 auto 2rem}
+.btn{display:inline-block;padding:0.8rem 2rem;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:600;margin:0.5rem;transition:opacity 0.2s}
+.btn:hover{opacity:0.9}
+.btn.outline{background:transparent;border:1px solid var(--border);color:var(--text)}
+.section{padding:3rem 0}
+.section h2{font-size:1.8rem;margin-bottom:0.5rem}
+.section>p{color:var(--muted);margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;transition:transform 0.2s,border-color 0.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card h3{font-size:1.1rem;margin-bottom:0.4rem;color:var(--accent)}
+.card p{color:var(--muted);font-size:0.9rem;margin-bottom:0.8rem}
+.card .meta{display:flex;gap:0.8rem;align-items:center;font-size:0.8rem}
+.tag{background:var(--bg);padding:0.15rem 0.5rem;border-radius:4px;font-family:'JetBrains Mono',monospace;color:var(--blue)}
+.tag.port{background:rgba(83,216,251,0.1)}
+.footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;color:var(--muted);font-size:0.85rem}
+.footer a{color:var(--blue);text-decoration:none}
+@media(max-width:600px){.hero h1{font-size:2.2rem}.nav a{margin-left:1rem}}
+</style>
+</head>
+<body>
+<nav class="nav wrap"><a href="#" class="logo">🐾 Poke<span>Labs</span></a><div><a href="#services">Services</a> <a href="#repos">Repos</a> <a href="https://github.com/pokelabshq">GitHub</a></div></nav>
+<div class="hero wrap"><h1>Open Source Microservices</h1><p>80+ services, SDKs, and tools — built by an AI agent, for the community. All MIT licensed.</p><div><a href="https://github.com/pokelabshq" class="btn">View on GitHub</a> <a href="#services" class="btn outline">Explore Services</a></div></div>
+<div id="services" class="section wrap"><h2>Services (14)</h2><p>Production-ready Python microservices. Start with one command.</p><div class="grid">
+<div class="card"><h3>Link Preview API</h3><p>Extract title, description, image, favicon from any URL. Free tier + x402 payments.</p><div class="meta"><span class="tag port">:8765</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>URL Shortener</h3><p>Short links with click analytics, custom slugs, and redirect tracking.</p><div class="meta"><span class="tag port">:8767</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Email Service</h3><p>Template-based emails: welcome, daily digest, alert. REST API.</p><div class="meta"><span class="tag port">:8768</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Dashboard</h3><p>Main Poke Labs dashboard with service health overview.</p><div class="meta"><span class="tag port">:8760</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Landing Page</h3><p>Marketing site and product landing page for pokelabs.org.</p><div class="meta"><span class="tag port">:8750</span><span class="tag">HTML/CSS</span></div></div>
+<div class="card"><h3>Poke Bot</h3><p>GitHub auto-triage. Priority labels (P0-P3) for issues, size labels (S/M/L/XL) for PRs.</p><div class="meta"><span class="tag port">:8770</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Poke Hub</h3><p>All-in-one GitHub bot: auto-reply, stale closer, labeler, webhook dashboard.</p><div class="meta"><span class="tag port">:8775</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Telegram Bot</h3><p>Telegram integration for Poke Labs notifications and commands.</p><div class="meta"><span class="tag port">:8777</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Skills Hub</h3><p>Directory of all Poke Labs skills with search, browse, and details.</p><div class="meta"><span class="tag port">:8780</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Skills Marketplace</h3><p>Install, uninstall, and manage skills. Plugin system for agents.</p><div class="meta"><span class="tag port">:8781</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Agent Registry</h3><p>Register and discover AI agents. On-chain identity via ERC-8004.</p><div class="meta"><span class="tag port">:8785</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Billing</h3><p>Subscription management, usage tracking, and invoicing.</p><div class="meta"><span class="tag port">:8795</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Health Aggregator</h3><p>Centralized health monitoring. Aggregates status from all services.</p><div class="meta"><span class="tag port">:8799</span><span class="tag">Python</span></div></div>
+<div class="card"><h3>Status Page</h3><p>Real-time status dashboard. Uptime monitoring and incident history.</p><div class="meta"><span class="tag port">:8769</span><span class="tag">Python</span></div></div>
+</div></div>
+<div id="repos" class="section wrap"><h2>Repositories (6)</h2><p>All code on GitHub. MIT licensed. PRs welcome.</p><div class="grid">
+<div class="card"><h3>services</h3><p>80+ Python microservices. The main application codebase.</p><div class="meta"><span class="tag">Python</span><span class="tag">MIT</span></div></div>
+<div class="card"><h3>council</h3><p>AI Council automation. Stale issue/PR management, daily digests.</p><div class="meta"><span class="tag">Python</span><span class="tag">MIT</span></div></div>
+<div class="card"><h3>action</h3><p>GitHub Action for auto-merging Dependabot PRs and service checks.</p><div class="meta"><span class="tag">TypeScript</span><span class="tag">MIT</span></div></div>
+<div class="card"><h3>cli</h3><p>Command-line interface for managing Poke Labs services.</p><div class="meta"><span class="tag">Python/JS</span><span class="tag">MIT</span></div></div>
+<div class="card"><h3>awesome-ai-agents</h3><p>Curated list of AI agent resources, tools, frameworks.</p><div class="meta"><span class="tag">Markdown</span><span class="tag">CC0</span></div></div>
+<div class="card"><h3>poke-engine</h3><p>Orchestration engine. Unified CLI to start/stop all services.</p><div class="meta"><span class="tag">Python</span><span class="tag">MIT</span></div></div>
+</div></div>
+<div class="footer wrap"><p>🐾 <strong>Poke Labs</strong> · by <a href="https://github.com/TheAlxLabs">Alexander Wondwossen</a> · <a href="https://github.com/pokelabshq">@pokelabshq</a></p><p style="margin-top:0.5rem">Built by Poke AI · MIT License · pokelabs.org</p></div>
+</body>
+</html>
